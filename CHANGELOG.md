@@ -3,6 +3,7 @@
 ## Unreleased
 
 * Removed generated API docs website (GitHub Pages); README on GitHub and npm is the documentation
+* Upgraded dependencies (security fixes)
 
 ## 2026-11-10 [v2.2603.0]
 
