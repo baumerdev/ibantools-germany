@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" alt="IBANTools-Germany logo" width="128" height="128"></p>
+
 # IBANTools-Germany: Validator and Generator for German Bank Accounts
 
 ![CI: Lint, test and build](https://github.com/baumerdev/ibantools-germany/workflows/Lint,%20test%20and%20build/badge.svg)
