@@ -7,7 +7,7 @@
     "type": "git",
     "url": "git+https://github.com/baumerdev/ibantools-germany.git"
   },
-  "homepage": "https://baumerdev.github.io/ibantools-germany/",
+  "homepage": "https://github.com/baumerdev/ibantools-germany#readme",
   "license": "MIT OR MPL-2.0",
   "keywords": [
     "iban",
@@ -52,8 +52,7 @@
     "test": "jest",
     "test:dev": "jest --watchAll",
     "test:coverage": "rimraf coverage && jest --coverage",
-    "clean": "rimraf dist docs coverage package ibantools-germany*.tgz",
-    "docs": "rimraf docs && typedoc --entryPoints src/main.ts --out docs/",
+    "clean": "rimraf dist coverage package ibantools-germany*.tgz",
     "build": "tsc -p tsconfig.build.json",
     "build:all": "rimraf dist && npm run build && npm run esm-wrapper && npm run esbuild",
     "esm-wrapper": "ts-node src/cli/esm-wrapper.ts",
@@ -74,7 +73,6 @@
     "rimraf": "^6.1.3",
     "ts-jest": "^29.4.9",
     "ts-node": "^10.9.2",
-    "typedoc": "^0.28.19",
     "typescript": "^5.9.3"
   },
   "engines": {

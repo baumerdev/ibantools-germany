@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+* Removed generated API docs website (GitHub Pages); README on GitHub and npm is the documentation
+
 ## 2026-11-10 [v2.2603.0]
 
 * Additionally includes data valid from 2026-12-07, removes data valid before 2026-09-07
