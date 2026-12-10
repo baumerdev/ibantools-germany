@@ -70,6 +70,12 @@ export const method51NominalAccount = (number: string): Result => {
 
 export default (number: string): Result => {
   const paddedNumber = paddedAccountNumber(number);
+
+  // Exemption
+  if (paddedNumber.slice(2, 3) === "9") {
+    return method51NominalAccount(paddedNumber);
+  }
+
   if (method51aCore(paddedNumber) === "VALID") {
     return "VALID";
   }
@@ -82,10 +88,6 @@ export default (number: string): Result => {
 
   if (Number(paddedNumber.slice(9, 10)) >= 7) {
     return "INVALID";
-  }
-
-  if (paddedNumber.slice(2, 3) === "9") {
-    return method51NominalAccount(paddedNumber);
   }
 
   return method51dCore(paddedNumber);

@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 2026-12-10 [v2.2603.1]
 
+* Fixed method 51 ; [#29](https://github.com/baumerdev/ibantools-germany/issues/29)
 * Removed generated API docs website (GitHub Pages); README on GitHub and npm is the documentation
 * Upgraded dependencies (security fixes)
 
