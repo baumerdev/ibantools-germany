@@ -10,7 +10,7 @@ numbers. It can be used standalone or as an enhancement of IBAN validators, like
 [IBANTools](https://simplify.github.io/ibantools/).
 
 If you need German bank data in your project, e.g., to auto-fill forms when a
-user enters an IBAN, take a look at the side project [BankData-Germany](https://baumerdev.github.io/bankdata-germany/).
+user enters an IBAN, take a look at the side project [BankData-Germany](https://github.com/baumerdev/bankdata-germany).
 
 > _Version 2.2603.* includes data from 2026-09-07 to 2026-12-06, as well as from 2026-12-07 to 2027-03-07. Validation will be based on the data that is valid according to your system time (data changes at midnight CET on 2026-12-07)._
 

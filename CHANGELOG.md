@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 [v2.2603.2]
+
+* Fixed BankData-Germany link in README (API docs website was removed)
+
 ## 2026-12-10 [v2.2603.1]
 
 * Fixed method 51 ; [#29](https://github.com/baumerdev/ibantools-germany/issues/29)
